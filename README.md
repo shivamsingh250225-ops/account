@@ -11,7 +11,7 @@ Built by **Shivam Singh** — Online MBA (Analytics & Data Science + IT & FinTec
 ## Repository Contents
 
 ```text
-interior-showroom-accounting-bi-suite/
+account/
 ├── workbooks/
 │   ├── Interior_Tomorrow_Accounting_Suite.xlsx   # 15 sheets (14 visible + hidden _Search_Engine)
 │   └── Semblance_Showroom_Accounting_Suite.xlsx  # 16 sheets (15 visible + hidden _Search_Engine)
